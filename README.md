@@ -15,7 +15,6 @@
 
 <hr>
 
-
 ![Artificial Intelligence](https://img.shields.io/badge/-Artificial%20Intelligence-065535?style=for-the-badge&logo=openai&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Database](https://img.shields.io/badge/-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
