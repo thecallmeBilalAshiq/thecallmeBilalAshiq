@@ -13,7 +13,18 @@
 </div   
 
 
+
+
+
 <hr>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MuhammadFaizan-prog/MuhammadFaizan-prog/b8a4544c157b470302049120ee6462543a708132/koi/koi.gif" width="256" alt="My white koi swimming in a circle" />
+  <img src="https://raw.githubusercontent.com/MuhammadFaizan-prog/MuhammadFaizan-prog/b8a4544c157b470302049120ee6462543a708132/koi2/koi.gif" width="256" alt="My gold koi swimming in a circle" />
+</p>
+
+
+<hr>
+
 
 ![Artificial Intelligence](https://img.shields.io/badge/-Artificial%20Intelligence-065535?style=for-the-badge&logo=openai&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
