@@ -28,13 +28,11 @@
 <img src="assets/h-projects.svg" width="100%" alt="~/projects" />
 
 <a href="https://neurohireofficial.vercel.app"><img src="assets/projects/neurohire.svg" width="49%" alt="NeuroHire" /></a>
+<a href="https://glimstack.vercel.app"><img src="assets/projects/glimstack.svg" width="49%" alt="Glimstack" /></a>
 <a href="https://github.com/thecallmeBilalAshiq/NeuroSecure"><img src="assets/projects/neurosecure.svg" width="49%" alt="NeuroSecure" /></a>
 <a href="https://github.com/thecallmeBilalAshiq/RAG-for-Diagnostic-Reasoning-on-Clinical-Notes-DiReCT-"><img src="assets/projects/rag-diagnostic.svg" width="49%" alt="RAG Diagnostics" /></a>
-<a href="https://github.com/thecallmeBilalAshiq/Urdu_Conversational_Chatbot-Transformer_with_Multi_Head_Attention"><img src="assets/projects/urdu-chatbot.svg" width="49%" alt="Urdu Chatbot" /></a>
 <a href="https://huggingface.co/spaces/methebilalashiq/storyteller_image_caption_generator"><img src="assets/projects/viewtoverse.svg" width="49%" alt="ViewToVerse" /></a>
-<a href="https://github.com/thecallmeBilalAshiq/Phishing-Hunter"><img src="assets/projects/phishing-hunter.svg" width="49%" alt="Phishing Hunter" /></a>
 <a href="https://comfortstudio.co.uk"><img src="assets/projects/comfort-studio.svg" width="49%" alt="Comfort Studio UK" /></a>
-<a href="https://sapphireproserve.vercel.app"><img src="assets/projects/career-proserve.svg" width="49%" alt="Career ProServe" /></a>
 
 <a href="https://bilalashiq.vercel.app/projects"><img src="https://img.shields.io/badge/see_all_projects_→-b794ff?style=for-the-badge" alt="See all projects" /></a>
 
