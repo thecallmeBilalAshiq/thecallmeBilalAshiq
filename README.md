@@ -49,7 +49,6 @@
 <img height="175" src="https://github-readme-stats-six-ebon-56.vercel.app/api/top-langs?username=thecallmeBilalAshiq&layout=compact&langs_count=8&card_width=330&hide_border=true&border_radius=20&bg_color=30,0a0e27,2a0f4a&title_color=ff7ac6&text_color=eef1ff" alt="Top languages" />
 
 <img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=thecallmeBilalAshiq&hide_border=true&border_radius=20&background=0A0E27&ring=FF7AC6&fire=FFD36E&currStreakLabel=6EE7FF&sideLabels=EEF1FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9AA3C7&stroke=B794FF" alt="GitHub streak" />
-<img height="175" src="https://leetcard.jacoblin.cool/Muhammad_Bilal_Ashiq?theme=unicorn&border=0&radius=20" alt="LeetCode stats" />
 
 <img src="https://raw.githubusercontent.com/thecallmeBilalAshiq/thecallmeBilalAshiq/output/github-snake-dark.svg#gh-dark-mode-only" width="100%" alt="snake eating contributions" />
 <img src="https://raw.githubusercontent.com/thecallmeBilalAshiq/thecallmeBilalAshiq/output/github-snake.svg#gh-light-mode-only" width="100%" alt="snake eating contributions" />
